@@ -1,0 +1,57 @@
+/* Portfolio stylesheet: styles the existing pages without adding content. */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  padding: 28px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.65;
+  color: #1f2937;
+  background: #f3f6fb;
+}
+body > nav, body > header, body > section, body > article, body > h1,
+body > p, body > form, body > footer, body > address {
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+nav {
+  padding: 15px 20px;
+  background: #142d4e;
+  border-radius: 10px;
+  color: #fff;
+}
+nav a { color: #fff; text-decoration: none; font-weight: 600; margin: 0 5px; }
+nav a:hover { color: #93c5fd; text-decoration: underline; }
+hr { max-width: 1000px; margin: 22px auto; border: 0; border-top: 1px solid #d7deea; }
+header, section, article, form, body > h1 {
+  max-width: 1000px;
+  margin: 22px auto;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #e3e8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(25, 45, 75, .06);
+}
+header img { display: block; width: 180px; height: 180px; object-fit: cover; border-radius: 12px; }
+h1, h2 { color: #142d4e; line-height: 1.25; }
+h1 { margin-top: 18px; }
+article img { width: 90px; height: 90px; object-fit: contain; margin-bottom: 8px; }
+address { color: #64748b; }
+a { color: #1769aa; }
+section ul, article ul { padding-left: 24px; }
+form fieldset { border: 1px solid #d7deea; border-radius: 8px; padding: 18px; }
+form table { width: 100%; border-collapse: separate; border-spacing: 8px 12px; }
+form td { vertical-align: top; }
+input, select, textarea, button { font: inherit; padding: 9px 11px; border: 1px solid #cbd5e1; border-radius: 6px; }
+input[type="radio"], input[type="checkbox"] { padding: 0; }
+textarea { max-width: 100%; }
+button { color: #fff; background: #1769aa; border: 0; cursor: pointer; }
+button:hover { background: #12558b; }
+footer { max-width: 1000px; margin: 24px auto; color: #64748b; text-align: center; }
+@media (max-width: 640px) {
+  body { padding: 14px 10px; }
+  nav { line-height: 2.2; padding: 12px; }
+  header, section, article, form, body > h1 { padding: 17px; }
+  form table, form tbody, form tr, form td { display: block; width: 100%; }
+}
